@@ -75,3 +75,4 @@ Use the relocate option in the Spitfire Audio app, point it at the new folder, a
 Spitfire Audio and Originals are trademarks of Spitfire Audio Holdings Ltd. This page describes the Windows plug-in release and is not affiliated with or endorsed by the vendor. Sample library content remains subject to the Spitfire Audio end user license agreement.
 
 <!-- m:867b28444d -->
+
